@@ -1,3 +1,4 @@
-Hoc Python
-Hoc AI
-Luyen tap moi ngay
+bai1
+bai2
+bai3
+
