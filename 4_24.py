@@ -1,0 +1,15 @@
+print("Sinh vien: Nguyen Gia Huy")
+print("Ma so SV : 245752021610165")
+print("##########################")
+s = input("Nhap mot cau: ")
+chu_hoa = 0
+chu_thuong = 0
+
+for char in s:
+    if char.isupper():
+        chu_hoa += 1
+    elif char.islower():
+        chu_thuong += 1
+
+print("Chu hoa:", chu_hoa)
+print("Chu thuong:", chu_thuong)

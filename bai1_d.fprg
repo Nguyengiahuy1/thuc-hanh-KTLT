@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="bai1_d"/>
+        <attribute name="authors" value="HP"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-25 08:30:20 SA"/>
+        <attribute name="created" value="SFA7REVTS1RPUC1DQU5OM1JROzIwMjUtMDktMjU7MDg6MTU6MzIgU0E7MjUxNg=="/>
+        <attribute name="edited" value="SFA7REVTS1RPUC1DQU5OM1JROzIwMjUtMDktMjU7MDg6MzA6MjAgU0E7MTsyNjE4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="c" type="Real" array="False" size=""/>
+            <declare name="h" type="Real" array="False" size=""/>
+            <declare name="S" type="Real" array="False" size=""/>
+            <output expression="&quot;nhap canh: &quot;" newline="False"/>
+            <input variable="c"/>
+            <output expression="&quot;nhap chieu cao: &quot;" newline="False"/>
+            <input variable="h"/>
+            <assign variable="S" expression="(c*h)/2"/>
+            <output expression="&quot;dien tich tam giac la &quot;&amp;S" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
